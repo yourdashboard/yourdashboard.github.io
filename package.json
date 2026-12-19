@@ -1,0 +1,9 @@
+{
+  "name": "your-dashboard",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {"build": "node build.mjs", "test": "node --test tests/*.mjs"},
+  "dependencies": {"@supabase/supabase-js":"2.95.3","lucide":"1.94.0","@fontsource-variable/manrope":"5.3.2"},
+  "devDependencies": {"esbuild":"0.28.2","@electric-sql/pglite":"0.3.15"}
+}
